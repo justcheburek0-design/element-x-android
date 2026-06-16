@@ -106,8 +106,8 @@ private val MiuiLight = object {
 
     val gradientCritical1 = Color(0xFFE53935)
     val gradientCritical2 = Color(0xFFFF5252)
-    val gradientCritical3 = Color(0xFFFF8A80)
-    val gradientCritical4 = Color(0xFFFFAB91)
+    val gradientInfo1 = Color(0xFF1976D2)
+    val gradientInfo2 = Color(0xFF42A5F5)
 
     val gradientSubtle1 = Color(0xFFF5F5F5)
     val gradientSubtle2 = Color(0xFFEEEEEE)
@@ -203,8 +203,8 @@ private val MiuiDark = object {
 
     val gradientCritical1 = Color(0xFFEF5350)
     val gradientCritical2 = Color(0xFFFF5252)
-    val gradientCritical3 = Color(0xFFFF8A80)
-    val gradientCritical4 = Color(0xFFFFAB91)
+    val gradientInfo1 = Color(0xFF1565C0)
+    val gradientInfo2 = Color(0xFF42A5F5)
 
     val gradientSubtle1 = Color(0xFF1E1E1E)
     val gradientSubtle2 = Color(0xFF252525)
@@ -276,8 +276,8 @@ val miuiColorsLight = SemanticColors(
     gradientActionStop4 = MiuiLight.gradientAction4,
     gradientCriticalStop1 = MiuiLight.gradientCritical1,
     gradientCriticalStop2 = MiuiLight.gradientCritical2,
-    gradientCriticalStop3 = MiuiLight.gradientCritical3,
-    gradientCriticalStop4 = MiuiLight.gradientCritical4,
+    gradientInfoStop1 = MiuiLight.gradientInfo1,
+    gradientInfoStop2 = MiuiLight.gradientInfo2,
     gradientSubtleStop1 = MiuiLight.gradientSubtle1,
     gradientSubtleStop2 = MiuiLight.gradientSubtle2,
     gradientSubtleStop3 = MiuiLight.gradientSubtle3,
@@ -379,8 +379,8 @@ val miuiColorsDark = SemanticColors(
     gradientActionStop4 = MiuiDark.gradientAction4,
     gradientCriticalStop1 = MiuiDark.gradientCritical1,
     gradientCriticalStop2 = MiuiDark.gradientCritical2,
-    gradientCriticalStop3 = MiuiDark.gradientCritical3,
-    gradientCriticalStop4 = MiuiDark.gradientCritical4,
+    gradientInfoStop1 = MiuiDark.gradientInfo1,
+    gradientInfoStop2 = MiuiDark.gradientInfo2,
     gradientSubtleStop1 = MiuiDark.gradientSubtle1,
     gradientSubtleStop2 = MiuiDark.gradientSubtle2,
     gradientSubtleStop3 = MiuiDark.gradientSubtle3,
